@@ -38,7 +38,7 @@ non-partisan). Ballot questions stay neutral.
 - resultTone() returns 'rep' | 'dem' | 'orange'; other parties map to orange
 - RaceCard and FeaturedRace guard ballot questions out of colouring
 - rename the card/hero CSS selector from 'ind' to 'orange'",[![](https://github.com/gadenbuie/ga-44-election-26/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)](https://github.com/gadenbuie/ga-44-election-26/actions/runs/41845014958)
-gadenbuie,gadenbuie,gadenbuie/gadenbuie,6,0,0,5,FALSE,https://github.com/gadenbuie/gadenbuie,6,5d846fdec0bcf14764c8e96f36ed0b49022a20f2,Update github-metrics.svg - [Skip GitHub Action],[![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/46999585046)
+gadenbuie,gadenbuie,gadenbuie/gadenbuie,6,0,0,5,FALSE,https://github.com/gadenbuie/gadenbuie,6,ff4a2d1d6b46b873fc1ed0a326b21b2e173e728b,Update github-metrics.svg - [Skip GitHub Action],[![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/47345878312)
 gadenbuie,gadenbuie.github.io,gadenbuie/gadenbuie.github.io,0,0,0,1,FALSE,https://github.com/gadenbuie/gadenbuie.github.io,0,NA,NA,NA
 gadenbuie,gadenbuie.r-universe.dev,gadenbuie/gadenbuie.r-universe.dev,0,0,0,0,FALSE,https://github.com/gadenbuie/gadenbuie.r-universe.dev,0,NA,NA,NA
 gadenbuie,garrickadenbuie-com,gadenbuie/garrickadenbuie-com,25,0,40,7,FALSE,https://github.com/gadenbuie/garrickadenbuie-com,25,NA,NA,NA
@@ -97,7 +97,7 @@ debut.
   were created (median gap 0 days), so without the grace window 61% of new
   packages would be badged ""updated"" before anyone saw them
 - card reads `new · added <date>` rather than implying the latest commit is
-  the arrival",[![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/47079605338) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836)
+  the arrival",[![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/47378180346) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836)
 gadenbuie,nonlinear-opt-notes,gadenbuie/nonlinear-opt-notes,4,0,0,3,FALSE,https://github.com/gadenbuie/nonlinear-opt-notes,4,NA,NA,NA
 gadenbuie,oceanic-eighties,gadenbuie/oceanic-eighties,12,0,0,4,FALSE,https://github.com/gadenbuie/oceanic-eighties,12,NA,NA,NA
 gadenbuie,pagedown-cheatsheet,gadenbuie/pagedown-cheatsheet,4,0,0,0,FALSE,https://github.com/gadenbuie/pagedown-cheatsheet,4,NA,NA,NA
@@ -145,7 +145,13 @@ gadenbuie,rstudio-ide-tips,gadenbuie/rstudio-ide-tips,6,0,0,1,FALSE,https://gith
 gadenbuie,rstudio-ide-tips-demo,gadenbuie/rstudio-ide-tips-demo,7,0,0,2,FALSE,https://github.com/gadenbuie/rstudio-ide-tips-demo,7,NA,NA,NA
 gadenbuie,rstudioAddinFriend,gadenbuie/rstudioAddinFriend,5,0,0,0,FALSE,https://github.com/gadenbuie/rstudioAddinFriend,5,NA,NA,NA
 gadenbuie,rstudioconf-notes,gadenbuie/rstudioconf-notes,2,0,0,0,FALSE,https://github.com/gadenbuie/rstudioconf-notes,2,NA,NA,NA
-gadenbuie,seams,gadenbuie/seams,0,0,0,0,FALSE,https://github.com/gadenbuie/seams,0,e1bfeaba6d9c9a29e9d37877f62230038abf51b6,docs: move CLI to the menubar right side and last in the sidebar,[![](https://github.com/gadenbuie/seams/workflows/check%20cli/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/46934977846) [![](https://github.com/gadenbuie/seams/workflows/Deploy%20docs/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/46934977874)
+gadenbuie,seams,gadenbuie/seams,0,0,1,0,FALSE,https://github.com/gadenbuie/seams,0,359d2a7fe0470b9430da0884f831f6ba41d6f470,"ci(publish): also stage on a version tag push
+
+A release created by release.yml with the default GITHUB_TOKEN does not
+fire a release event, so the publish workflow never ran for the tag.
+Publishing now triggers on the tag push itself, with the release event
+kept for manually created releases.",[![](https://github.com/gadenbuie/seams/workflows/check%20cli/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/47267268052)
+gadenbuie,seams,gadenbuie/seams,0,0,1,0,FALSE,https://github.com/gadenbuie/seams,0,b5e0f74b92f87f42ddf21eee8cf2f64257a02a06,chore: release @grrrck/seams 0.3.0,[![](https://github.com/gadenbuie/seams/workflows/Deploy%20docs/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/47266934542) [![](https://github.com/gadenbuie/seams/workflows/Release/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/47267123643)
 gadenbuie,shiny-data-sci-adventure,gadenbuie/shiny-data-sci-adventure,0,0,0,0,FALSE,https://github.com/gadenbuie/shiny-data-sci-adventure,0,NA,NA,NA
 gadenbuie,shinyComponents,gadenbuie/shinyComponents,45,0,5,4,FALSE,https://github.com/gadenbuie/shinyComponents,45,NA,NA,NA
 gadenbuie,shinyThings,gadenbuie/shinyThings,25,0,2,3,FALSE,https://github.com/gadenbuie/shinyThings,25,NA,NA,NA
@@ -157,12 +163,12 @@ gadenbuie,speedDate,gadenbuie/speedDate,2,0,0,1,FALSE,https://github.com/gadenbu
 gadenbuie,sprinkles,gadenbuie/sprinkles,14,0,6,1,FALSE,https://github.com/gadenbuie/sprinkles,14,NA,NA,NA
 gadenbuie,sqrrl,gadenbuie/sqrrl,0,0,1,2,FALSE,https://github.com/gadenbuie/sqrrl,0,NA,NA,NA
 gadenbuie,starwarsdb,gadenbuie/starwarsdb,39,1,0,1,FALSE,https://github.com/gadenbuie/starwarsdb,NA,cd5e823ccbf88302b786bb4c6d21d42c198b715b,Increment version number to 0.1.3.9000,[![](https://github.com/gadenbuie/starwarsdb/workflows/R-CMD-check/badge.svg)](https://github.com/gadenbuie/starwarsdb/actions/runs/21813722050)
-gadenbuie,status,gadenbuie/status,29,3,1,4,FALSE,https://github.com/gadenbuie/status,29,4d75e2b7cf4c5cdf16b23bd7058b4f8b44b4c783,[status] 2026-12-02 10:39:38 UTC,[![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/47132071120)
+gadenbuie,status,gadenbuie/status,29,3,1,4,FALSE,https://github.com/gadenbuie/status,29,dd4071ea2fd2868b97cd5eef13cc77f8584c1ce1,[status] 2026-12-03 14:57:41 UTC,[![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/47420541974)
 gadenbuie,stylize.css,gadenbuie/stylize.css,0,0,0,7,FALSE,https://github.com/gadenbuie/stylize.css,0,NA,NA,NA
 gadenbuie,synamyn,gadenbuie/synamyn,10,0,0,0,FALSE,https://github.com/gadenbuie/synamyn,10,NA,NA,NA
 gadenbuie,ten-thousand-functions,gadenbuie/ten-thousand-functions,3,0,0,0,FALSE,https://github.com/gadenbuie/ten-thousand-functions,3,NA,NA,NA
 gadenbuie,tidy-tuesday,gadenbuie/tidy-tuesday,0,0,0,0,FALSE,https://github.com/gadenbuie/tidy-tuesday,0,NA,NA,NA
-gadenbuie,tidyexplain,gadenbuie/tidyexplain,798,0,14,234,FALSE,https://github.com/gadenbuie/tidyexplain,798,NA,NA,NA
+gadenbuie,tidyexplain,gadenbuie/tidyexplain,797,0,14,234,FALSE,https://github.com/gadenbuie/tidyexplain,797,NA,NA,NA
 gadenbuie,tidyjs-r,gadenbuie/tidyjs-r,18,0,0,0,FALSE,https://github.com/gadenbuie/tidyjs-r,18,ab08ac00ca174923699eccb624c44f11fe2c6804,fix: Use latest r-lib/actions at v2,[![](https://github.com/gadenbuie/tidyjs-r/workflows/.github/workflows/update-tidyjs.yaml/badge.svg)](https://github.com/gadenbuie/tidyjs-r/actions/runs/21809936668)
 gadenbuie,tiktokrmd,gadenbuie/tiktokrmd,19,0,1,0,FALSE,https://github.com/gadenbuie/tiktokrmd,19,NA,NA,NA
 gadenbuie,trug-ggplot2,gadenbuie/trug-ggplot2,22,0,0,9,FALSE,https://github.com/gadenbuie/trug-ggplot2,22,NA,NA,NA
@@ -184,7 +190,7 @@ gadenbuie,xaringan-line-focus,gadenbuie/xaringan-line-focus,1,0,0,0,FALSE,https:
 gadenbuie,xaringan-logo,gadenbuie/xaringan-logo,18,0,0,17,FALSE,https://github.com/gadenbuie/xaringan-logo,18,NA,NA,NA
 gadenbuie,xaringan2powerpoint,gadenbuie/xaringan2powerpoint,17,0,1,1,FALSE,https://github.com/gadenbuie/xaringan2powerpoint,17,NA,NA,NA
 gadenbuie,xaringanExtra,gadenbuie/xaringanExtra,449,11,32,37,FALSE,https://github.com/gadenbuie/xaringanExtra,NA,NA,NA,NA
-gadenbuie,xaringanthemer,gadenbuie/xaringanthemer,446,9,7,27,FALSE,https://github.com/gadenbuie/xaringanthemer,NA,NA,NA,NA
+gadenbuie,xaringanthemer,gadenbuie/xaringanthemer,445,9,7,27,FALSE,https://github.com/gadenbuie/xaringanthemer,NA,NA,NA,NA
 gadenbuie,yap-with-claude,gadenbuie/yap-with-claude,0,0,0,0,FALSE,https://github.com/gadenbuie/yap-with-claude,0,NA,NA,NA
 gadenbuie,yule-rstudio,gadenbuie/yule-rstudio,22,0,0,8,FALSE,https://github.com/gadenbuie/yule-rstudio,22,NA,NA,NA
 rstudio-education,gradethis,rstudio/gradethis,163,12,41,41,FALSE,https://github.com/rstudio/gradethis,NA,48aaf8957cdac09f45f540f841a6bcd55ac5e2f1,"fix: resolve R CMD check test failures (#370)
