@@ -38,7 +38,7 @@ non-partisan). Ballot questions stay neutral.
 - resultTone() returns 'rep' | 'dem' | 'orange'; other parties map to orange
 - RaceCard and FeaturedRace guard ballot questions out of colouring
 - rename the card/hero CSS selector from 'ind' to 'orange'",[![](https://github.com/gadenbuie/ga-44-election-26/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)](https://github.com/gadenbuie/ga-44-election-26/actions/runs/41845014958)
-gadenbuie,gadenbuie,gadenbuie/gadenbuie,6,0,0,5,FALSE,https://github.com/gadenbuie/gadenbuie,6,3b7b90461a16d05dd9fbfb74ea92e66ba518790b,Update github-metrics.svg - [Skip GitHub Action],[![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/48104401488)
+gadenbuie,gadenbuie,gadenbuie/gadenbuie,6,0,0,5,FALSE,https://github.com/gadenbuie/gadenbuie,6,b616b520b72d703928b25bb50013df1c67ffa8b8,Update github-metrics.svg - [Skip GitHub Action],[![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/48344119682)
 gadenbuie,gadenbuie.github.io,gadenbuie/gadenbuie.github.io,0,0,0,1,FALSE,https://github.com/gadenbuie/gadenbuie.github.io,0,NA,NA,NA
 gadenbuie,gadenbuie.r-universe.dev,gadenbuie/gadenbuie.r-universe.dev,0,0,0,0,FALSE,https://github.com/gadenbuie/gadenbuie.r-universe.dev,0,NA,NA,NA
 gadenbuie,garrickadenbuie-com,gadenbuie/garrickadenbuie-com,25,0,40,7,FALSE,https://github.com/gadenbuie/garrickadenbuie-com,25,NA,NA,NA
@@ -97,7 +97,7 @@ debut.
   were created (median gap 0 days), so without the grace window 61% of new
   packages would be badged ""updated"" before anyone saw them
 - card reads `new · added <date>` rather than implying the latest commit is
-  the arrival",[![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/48148567601) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836)
+  the arrival",[![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/48426708610) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836)
 gadenbuie,nonlinear-opt-notes,gadenbuie/nonlinear-opt-notes,4,0,0,3,FALSE,https://github.com/gadenbuie/nonlinear-opt-notes,4,NA,NA,NA
 gadenbuie,oceanic-eighties,gadenbuie/oceanic-eighties,12,0,0,4,FALSE,https://github.com/gadenbuie/oceanic-eighties,12,NA,NA,NA
 gadenbuie,pagedown-cheatsheet,gadenbuie/pagedown-cheatsheet,4,0,0,0,FALSE,https://github.com/gadenbuie/pagedown-cheatsheet,4,NA,NA,NA
@@ -145,7 +145,17 @@ gadenbuie,rstudio-ide-tips,gadenbuie/rstudio-ide-tips,6,0,0,1,FALSE,https://gith
 gadenbuie,rstudio-ide-tips-demo,gadenbuie/rstudio-ide-tips-demo,7,0,0,2,FALSE,https://github.com/gadenbuie/rstudio-ide-tips-demo,7,NA,NA,NA
 gadenbuie,rstudioAddinFriend,gadenbuie/rstudioAddinFriend,5,0,0,0,FALSE,https://github.com/gadenbuie/rstudioAddinFriend,5,NA,NA,NA
 gadenbuie,rstudioconf-notes,gadenbuie/rstudioconf-notes,2,0,0,0,FALSE,https://github.com/gadenbuie/rstudioconf-notes,2,NA,NA,NA
-gadenbuie,seams,gadenbuie/seams,1,0,1,0,FALSE,https://github.com/gadenbuie/seams,1,064041e57353d2ae9005ef586f504aca0246a055,chore: release @grrrck/seams 0.3.1,[![](https://github.com/gadenbuie/seams/workflows/check%20cli/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/47905041455) [![](https://github.com/gadenbuie/seams/workflows/Deploy%20docs/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/47905041268) [![](https://github.com/gadenbuie/seams/workflows/Publish%20@grrrck/seams/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/47905063495) [![](https://github.com/gadenbuie/seams/workflows/Release/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/47905063427)
+gadenbuie,seams,gadenbuie/seams,1,0,0,0,FALSE,https://github.com/gadenbuie/seams,1,a5f6be790391689b1775469e6c3531164b1599dc,chore(cli): release 0.4.0,[![](https://github.com/gadenbuie/seams/workflows/Deploy%20docs/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/48422914923)
+gadenbuie,seams,gadenbuie/seams,1,0,0,0,FALSE,https://github.com/gadenbuie/seams,1,d9a6b27df48391f109c3d9cf4f07654a70d3df0c,"docs: keep the generated changelog page clean around an empty section
+
+A fresh Unreleased section stacks two blank lines in the generated
+docmd container, which the format check rejects.",[![](https://github.com/gadenbuie/seams/workflows/Publish%20@grrrck/seams/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/48422944817) [![](https://github.com/gadenbuie/seams/workflows/Release/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/48422944744)
+gadenbuie,seams,gadenbuie/seams,1,0,0,0,FALSE,https://github.com/gadenbuie/seams,1,faa88874b226db569b3dfd4c069684a07870b75d,"ci(publish): open the hash-record pull request with create-pull-request
+
+The job's gh pr create failed on the repository's GitHub Actions pull
+request permission; the peter-evans/create-pull-request action does the
+branch, commit, and pull request in one step, skips silently when the
+history did not change, and updates an existing pull request on a re-run.",[![](https://github.com/gadenbuie/seams/workflows/check%20cli/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/48424690026)
 gadenbuie,shiny-data-sci-adventure,gadenbuie/shiny-data-sci-adventure,0,0,0,0,FALSE,https://github.com/gadenbuie/shiny-data-sci-adventure,0,NA,NA,NA
 gadenbuie,shinyComponents,gadenbuie/shinyComponents,45,0,5,4,FALSE,https://github.com/gadenbuie/shinyComponents,45,NA,NA,NA
 gadenbuie,shinyThings,gadenbuie/shinyThings,25,0,2,3,FALSE,https://github.com/gadenbuie/shinyThings,25,NA,NA,NA
@@ -157,7 +167,7 @@ gadenbuie,speedDate,gadenbuie/speedDate,2,0,0,1,FALSE,https://github.com/gadenbu
 gadenbuie,sprinkles,gadenbuie/sprinkles,14,0,6,1,FALSE,https://github.com/gadenbuie/sprinkles,14,NA,NA,NA
 gadenbuie,sqrrl,gadenbuie/sqrrl,0,0,1,2,FALSE,https://github.com/gadenbuie/sqrrl,0,NA,NA,NA
 gadenbuie,starwarsdb,gadenbuie/starwarsdb,39,1,0,1,FALSE,https://github.com/gadenbuie/starwarsdb,NA,NA,NA,NA
-gadenbuie,status,gadenbuie/status,29,3,1,4,FALSE,https://github.com/gadenbuie/status,29,bb8c54779048cb3c4d4250df5fb6bb9706eb09ef,[status] 2026-12-08 01:47:38 UTC,[![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/48186580843)
+gadenbuie,status,gadenbuie/status,29,3,1,4,FALSE,https://github.com/gadenbuie/status,29,1992caeab119a0124921f2e1ced05dd652cf42b2,[status] 2026-12-08 23:28:45 UTC,[![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/48459156491)
 gadenbuie,stylize.css,gadenbuie/stylize.css,0,0,0,7,FALSE,https://github.com/gadenbuie/stylize.css,0,NA,NA,NA
 gadenbuie,synamyn,gadenbuie/synamyn,10,0,0,0,FALSE,https://github.com/gadenbuie/synamyn,10,NA,NA,NA
 gadenbuie,ten-thousand-functions,gadenbuie/ten-thousand-functions,3,0,0,0,FALSE,https://github.com/gadenbuie/ten-thousand-functions,3,NA,NA,NA
