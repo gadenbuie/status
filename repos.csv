@@ -38,7 +38,7 @@ non-partisan). Ballot questions stay neutral.
 - resultTone() returns 'rep' | 'dem' | 'orange'; other parties map to orange
 - RaceCard and FeaturedRace guard ballot questions out of colouring
 - rename the card/hero CSS selector from 'ind' to 'orange'",[![](https://github.com/gadenbuie/ga-44-election-26/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)](https://github.com/gadenbuie/ga-44-election-26/actions/runs/41845014958)
-gadenbuie,gadenbuie,gadenbuie/gadenbuie,6,0,0,5,FALSE,https://github.com/gadenbuie/gadenbuie,6,a142fcd92eab5630ff44bbceec135ab250a18eb1,Update github-metrics.svg - [Skip GitHub Action],[![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/48675848838)
+gadenbuie,gadenbuie,gadenbuie/gadenbuie,6,0,0,5,FALSE,https://github.com/gadenbuie/gadenbuie,6,9ad4e54294df5ec44b093e4487d1ab6a97594a23,Update github-metrics.svg - [Skip GitHub Action],[![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/48798948204)
 gadenbuie,gadenbuie.github.io,gadenbuie/gadenbuie.github.io,0,0,0,1,FALSE,https://github.com/gadenbuie/gadenbuie.github.io,0,NA,NA,NA
 gadenbuie,gadenbuie.r-universe.dev,gadenbuie/gadenbuie.r-universe.dev,0,0,0,0,FALSE,https://github.com/gadenbuie/gadenbuie.r-universe.dev,0,NA,NA,NA
 gadenbuie,garrickadenbuie-com,gadenbuie/garrickadenbuie-com,25,0,40,7,FALSE,https://github.com/gadenbuie/garrickadenbuie-com,25,NA,NA,NA
@@ -97,7 +97,7 @@ debut.
   were created (median gap 0 days), so without the grace window 61% of new
   packages would be badged ""updated"" before anyone saw them
 - card reads `new · added <date>` rather than implying the latest commit is
-  the arrival",[![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/48686913863) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836)
+  the arrival",[![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/48910780831) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836)
 gadenbuie,nonlinear-opt-notes,gadenbuie/nonlinear-opt-notes,4,0,0,3,FALSE,https://github.com/gadenbuie/nonlinear-opt-notes,4,NA,NA,NA
 gadenbuie,oceanic-eighties,gadenbuie/oceanic-eighties,12,0,0,4,FALSE,https://github.com/gadenbuie/oceanic-eighties,12,NA,NA,NA
 gadenbuie,pagedown-cheatsheet,gadenbuie/pagedown-cheatsheet,4,0,0,0,FALSE,https://github.com/gadenbuie/pagedown-cheatsheet,4,NA,NA,NA
@@ -110,14 +110,10 @@ gadenbuie,podcasts,gadenbuie/podcasts,1,0,0,0,FALSE,https://github.com/gadenbuie
 gadenbuie,posit-conf-chat,gadenbuie/posit-conf-chat,0,0,0,1,FALSE,https://github.com/gadenbuie/posit-conf-chat,0,NA,NA,NA
 gadenbuie,positron-plus-1-e,gadenbuie/positron-plus-1-e,22,0,3,3,FALSE,https://github.com/gadenbuie/positron-plus-1-e,22,NA,NA,NA
 gadenbuie,quarto-auto-dark,gadenbuie/quarto-auto-dark,26,0,0,0,FALSE,https://github.com/gadenbuie/quarto-auto-dark,26,NA,NA,NA
-gadenbuie,quarto-base64,gadenbuie/quarto-base64,7,0,0,0,FALSE,https://github.com/gadenbuie/quarto-base64,7,9f6b0ef5dfbe2763be6711b08a42660601619be1,"feat: add Quarto Wizard schema and snippets (#2)
-
-* feat: add Quarto Wizard schema and snippets
-
-* fix: drop prefix",[![](https://github.com/gadenbuie/quarto-base64/workflows/Render%20docs/badge.svg)](https://github.com/gadenbuie/quarto-base64/actions/runs/22318385606)
+gadenbuie,quarto-base64,gadenbuie/quarto-base64,7,0,0,0,FALSE,https://github.com/gadenbuie/quarto-base64,7,NA,NA,NA
 gadenbuie,quarto-bluesky-comments,gadenbuie/quarto-bluesky-comments,9,0,2,2,FALSE,https://github.com/gadenbuie/quarto-bluesky-comments,9,NA,NA,NA
 gadenbuie,quarto-dark-light,gadenbuie/quarto-dark-light,1,0,0,0,FALSE,https://github.com/gadenbuie/quarto-dark-light,1,NA,NA,NA
-gadenbuie,quarto-now,gadenbuie/quarto-now,35,0,0,3,FALSE,https://github.com/gadenbuie/quarto-now,35,505802ea80099d4db0baf748c3a89c99524483bd,feat: add Quarto Wizard schema and snippets (#2),[![](https://github.com/gadenbuie/quarto-now/workflows/Render%20docs/badge.svg)](https://github.com/gadenbuie/quarto-now/actions/runs/22318414606)
+gadenbuie,quarto-now,gadenbuie/quarto-now,35,0,0,3,FALSE,https://github.com/gadenbuie/quarto-now,35,NA,NA,NA
 gadenbuie,quarto-panel-accordion,gadenbuie/quarto-panel-accordion,8,0,0,0,FALSE,https://github.com/gadenbuie/quarto-panel-accordion,8,NA,NA,NA
 gadenbuie,quarto-partials,gadenbuie/quarto-partials,30,0,2,1,FALSE,https://github.com/gadenbuie/quarto-partials,30,9da9cfbf783874f7043271d1f6f8a31fbf144f54,v0.1.2,[![](https://github.com/gadenbuie/quarto-partials/workflows/Render%20docs/badge.svg)](https://github.com/gadenbuie/quarto-partials/actions/runs/24849283968)
 gadenbuie,quarto-reprex,gadenbuie/quarto-reprex,0,0,0,0,FALSE,https://github.com/gadenbuie/quarto-reprex,0,NA,NA,NA
@@ -158,7 +154,7 @@ gadenbuie,speedDate,gadenbuie/speedDate,2,0,0,1,FALSE,https://github.com/gadenbu
 gadenbuie,sprinkles,gadenbuie/sprinkles,14,0,6,1,FALSE,https://github.com/gadenbuie/sprinkles,14,NA,NA,NA
 gadenbuie,sqrrl,gadenbuie/sqrrl,0,0,1,2,FALSE,https://github.com/gadenbuie/sqrrl,0,NA,NA,NA
 gadenbuie,starwarsdb,gadenbuie/starwarsdb,39,1,0,1,FALSE,https://github.com/gadenbuie/starwarsdb,NA,NA,NA,NA
-gadenbuie,status,gadenbuie/status,29,3,1,4,FALSE,https://github.com/gadenbuie/status,29,c19dd4b2a281cd27fb12aa9d2223aa5b543af55c,[status] 2026-12-10 02:49:14 UTC,[![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/48722518200)
+gadenbuie,status,gadenbuie/status,29,3,1,4,FALSE,https://github.com/gadenbuie/status,29,e7b34cc7b88ed0fa75c31d9b32e27155057ee504,[status] 2026-12-11 05:43:38 UTC,[![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/48937446158)
 gadenbuie,stylize.css,gadenbuie/stylize.css,0,0,0,7,FALSE,https://github.com/gadenbuie/stylize.css,0,NA,NA,NA
 gadenbuie,synamyn,gadenbuie/synamyn,10,0,0,0,FALSE,https://github.com/gadenbuie/synamyn,10,NA,NA,NA
 gadenbuie,ten-thousand-functions,gadenbuie/ten-thousand-functions,3,0,0,0,FALSE,https://github.com/gadenbuie/ten-thousand-functions,3,NA,NA,NA
@@ -168,7 +164,7 @@ gadenbuie,tidyjs-r,gadenbuie/tidyjs-r,18,0,0,0,FALSE,https://github.com/gadenbui
 gadenbuie,tiktokrmd,gadenbuie/tiktokrmd,19,0,1,0,FALSE,https://github.com/gadenbuie/tiktokrmd,19,NA,NA,NA
 gadenbuie,trug-ggplot2,gadenbuie/trug-ggplot2,22,0,0,9,FALSE,https://github.com/gadenbuie/trug-ggplot2,22,NA,NA,NA
 gadenbuie,trump-tweet-time,gadenbuie/trump-tweet-time,37,0,0,0,FALSE,https://github.com/gadenbuie/trump-tweet-time,37,NA,NA,NA
-gadenbuie,tweet-conf-dash,gadenbuie/tweet-conf-dash,126,0,6,75,FALSE,https://github.com/gadenbuie/tweet-conf-dash,126,NA,NA,NA
+gadenbuie,tweet-conf-dash,gadenbuie/tweet-conf-dash,125,0,6,75,FALSE,https://github.com/gadenbuie/tweet-conf-dash,125,NA,NA,NA
 gadenbuie,tweetrmd,gadenbuie/tweetrmd,101,0,6,13,FALSE,https://github.com/gadenbuie/tweetrmd,101,NA,NA,NA
 gadenbuie,tweets-of-the-year,gadenbuie/tweets-of-the-year,16,0,4,2,FALSE,https://github.com/gadenbuie/tweets-of-the-year,16,NA,NA,NA
 gadenbuie,usf-boot-camp-R,gadenbuie/usf-boot-camp-R,1,0,0,3,FALSE,https://github.com/gadenbuie/usf-boot-camp-R,1,NA,NA,NA
