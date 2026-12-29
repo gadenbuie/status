@@ -1,7 +1,8 @@
 # - name: Update status dashboard
 #   uses: gadenbuie/status/actions/status-update-rcmdcheck@main
 #   with:
-#     github-token-repo-scope: ${{ secrets.GITHUB_STATUS_UPDATE_TOKEN }}
+#     # NOTE: GitHub rejects secret names starting with GITHUB_
+#     github-token-repo-scope: ${{ secrets.GADENBUIE_STATUS }}
 #     status-repo: gadenbuie/status
 
 name: Update Status
