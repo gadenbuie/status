@@ -2,7 +2,7 @@ GitHub Dashboard
 ================
 
 ![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)
-2026-12-29 19:10:45 UTC
+2026-12-29 19:50:37 UTC
 
 | Repo | Stars | Subscribers | Issues | Forks | Status | Commit |
 |:---|---:|---:|---:|---:|:---|:---|
@@ -13,6 +13,7 @@ GitHub Dashboard
 | [gadenbuie/grkstyle](https://github.com/gadenbuie/grkstyle) | 90 | 0 | 5 | 15 | [![](https://github.com/gadenbuie/grkstyle/workflows/R-CMD-check/badge.svg)](https://github.com/gadenbuie/grkstyle/actions/runs/29965736775) | <a href="https://github.com/gadenbuie/grkstyle/commit/36707d97c2bceafc1f269555159289827279522c" title="Fix legacy styler unindent wrapper (#14)">36707d</a> |
 | [gadenbuie/metathis](https://github.com/gadenbuie/metathis) | 66 | 1 | 5 | 5 | [![](https://github.com/gadenbuie/metathis/workflows/R-CMD-check/badge.svg)](https://github.com/gadenbuie/metathis/actions/runs/52296713705) [![](https://github.com/gadenbuie/metathis/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/metathis/actions/runs/41673090432) | <a href="https://github.com/gadenbuie/metathis/commit/2dd7600ceb83766c0249541fd0f3ec79296088ba" title="Increment version number to 1.1.5.9000">2dd760</a> |
 | [gadenbuie/mynorfolk-dash](https://github.com/gadenbuie/mynorfolk-dash) | 43 | 0 | 1 | 7 | [![](https://github.com/gadenbuie/mynorfolk-dash/workflows/build-dash/badge.svg)](https://github.com/gadenbuie/mynorfolk-dash/actions/runs/28040863631) | <a href="https://github.com/gadenbuie/mynorfolk-dash/commit/4619c7c814725af56f2d3d6371f34dd2f5d6726b" title="[auto] Build Dashboard 2026-04-24 11:16">4619c7</a> |
+| [gadenbuie/status](https://github.com/gadenbuie/status) | 29 | 3 | 1 | 4 | [![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/52600300991) | <a href="https://github.com/gadenbuie/status/commit/4f2975f22576e92a89a878d25d54df99566c9dd4" title="[status] gadenbuie/epoxy 2026-12-29 19:12:11 UTC">4f2975</a> |
 | [gadenbuie/gadenbuie](https://github.com/gadenbuie/gadenbuie) | 6 | 0 | 0 | 5 | [![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/52587403113) | <a href="https://github.com/gadenbuie/gadenbuie/commit/c5a0ba980b347fa9ef9a0fa9f97a6cfba7f8fd6c" title="Update github-metrics.svg - [Skip GitHub Action]">c5a0ba</a> |
 | [gadenbuie/utpr](https://github.com/gadenbuie/utpr) | 2 | 0 | 0 | 1 | [![](https://github.com/gadenbuie/utpr/workflows/CI/badge.svg)](https://github.com/gadenbuie/utpr/actions/runs/42289659560) [![](https://github.com/gadenbuie/utpr/workflows/Release/badge.svg)](https://github.com/gadenbuie/utpr/actions/runs/42289827038) | <a href="https://github.com/gadenbuie/utpr/commit/e5facd440f16520ff42238d1d48f937c040bfd6d" title="fix: prefer a literal numeric branch over PR-number resolution">e5facd</a> |
 | [gadenbuie/seams](https://github.com/gadenbuie/seams) | 1 | 0 | 0 | 0 | [![](https://github.com/gadenbuie/seams/workflows/check%20cli/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/50151173312) [![](https://github.com/gadenbuie/seams/workflows/Deploy%20docs/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/50151173608) | <a href="https://github.com/gadenbuie/seams/commit/f87068262dcebb2988950b7e3c6e26155ef0b5c2" title="docs: start the try-it guide with a proposal and the real skills">f87068</a> |
@@ -49,7 +50,6 @@ GitHub Dashboard
 | [gadenbuie/rsconf_tweets](https://github.com/gadenbuie/rsconf_tweets) | 31 | 0 | 0 | 13 |
 | [gadenbuie/quarto-partials](https://github.com/gadenbuie/quarto-partials) | 30 | 0 | 2 | 1 |
 | [gadenbuie/slides](https://github.com/gadenbuie/slides) | 29 | 0 | 1 | 15 |
-| [gadenbuie/status](https://github.com/gadenbuie/status) | 29 | 3 | 1 | 4 |
 | [gadenbuie/ermoji](https://github.com/gadenbuie/ermoji) | 27 | 0 | 0 | 0 |
 | [gadenbuie/quarto-auto-dark](https://github.com/gadenbuie/quarto-auto-dark) | 26 | 0 | 0 | 0 |
 | [gadenbuie/garrickadenbuie-com](https://github.com/gadenbuie/garrickadenbuie-com) | 25 | 0 | 40 | 7 |
