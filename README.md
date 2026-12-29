@@ -2,10 +2,11 @@ GitHub Dashboard
 ================
 
 ![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)
-2026-12-29 18:05:10 UTC
+2026-12-29 18:12:59 UTC
 
 | Repo | Stars | Subscribers | Issues | Forks | Status | Commit |
 |:---|---:|---:|---:|---:|:---|:---|
+| [gadenbuie/epoxy](https://github.com/gadenbuie/epoxy) | 216 | 0 | 11 | 9 | [![](https://github.com/gadenbuie/epoxy/workflows/Package%20Maintenance/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52582926398) [![](https://github.com/gadenbuie/epoxy/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52582925091) [![](https://github.com/gadenbuie/epoxy/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52582925005) [![](https://github.com/gadenbuie/epoxy/workflows/test-coverage.yaml/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52582925037) | <a href="https://github.com/gadenbuie/epoxy/commit/321a06567cfb8fa07325ee23f2444ac734137110" title="chore(NEWS): add entries for #136–#140">321a06</a> |
 | [gadenbuie/cleanrmd](https://github.com/gadenbuie/cleanrmd) | 157 | 0 | 1 | 7 | [![](https://github.com/gadenbuie/cleanrmd/workflows/Package%20Maintenance/badge.svg)](https://github.com/gadenbuie/cleanrmd/actions/runs/36897653081) [![](https://github.com/gadenbuie/cleanrmd/workflows/R-CMD-check/badge.svg)](https://github.com/gadenbuie/cleanrmd/actions/runs/36897652012) | <a href="https://github.com/gadenbuie/cleanrmd/commit/5b297d6f8f637a018868b074376cb8c02e329c88" title="fix: clean up closed PR previews">5b297d</a> |
 | [gadenbuie/cleanrmd](https://github.com/gadenbuie/cleanrmd) | 157 | 0 | 1 | 7 | [![](https://github.com/gadenbuie/cleanrmd/workflows/Deploy%20documentation/badge.svg)](https://github.com/gadenbuie/cleanrmd/actions/runs/36895865667) | <a href="https://github.com/gadenbuie/cleanrmd/commit/ca51ca1cda2ef863ed5e7dc458eef934c5e2856d" title="Increment version number to 0.2.0.9000">ca51ca</a> |
 | [gadenbuie/shrtcts](https://github.com/gadenbuie/shrtcts) | 125 | 1 | 6 | 6 | [![](https://github.com/gadenbuie/shrtcts/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/shrtcts/actions/runs/28392230781) | <a href="https://github.com/gadenbuie/shrtcts/commit/5b9e6cd80162fe0fbadfadfc19abbadee3a9da62" title="fix(roxygen2): Use `tag_words()` for roxygen2 v8+">5b9e6c</a> |
@@ -31,7 +32,6 @@ GitHub Dashboard
 | [gadenbuie/xaringanExtra](https://github.com/gadenbuie/xaringanExtra) | 448 | 11 | 32 | 37 |
 | [gadenbuie/xaringanthemer](https://github.com/gadenbuie/xaringanthemer) | 444 | 9 | 7 | 27 |
 | [gadenbuie/ggpomological](https://github.com/gadenbuie/ggpomological) | 334 | 0 | 10 | 19 |
-| [gadenbuie/epoxy](https://github.com/gadenbuie/epoxy) | 216 | 0 | 12 | 9 |
 | [rstudio/gradethis](https://github.com/rstudio/gradethis) | 163 | 12 | 41 | 41 |
 | [gadenbuie/countdown](https://github.com/gadenbuie/countdown) | 160 | 0 | 10 | 16 |
 | [gadenbuie/tweet-conf-dash](https://github.com/gadenbuie/tweet-conf-dash) | 125 | 0 | 6 | 74 |
