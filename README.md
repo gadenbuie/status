@@ -2,11 +2,11 @@ GitHub Dashboard
 ================
 
 ![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)
-2026-12-29 19:06:57 UTC
+2026-12-29 19:10:45 UTC
 
 | Repo | Stars | Subscribers | Issues | Forks | Status | Commit |
 |:---|---:|---:|---:|---:|:---|:---|
-| [gadenbuie/epoxy](https://github.com/gadenbuie/epoxy) | 216 | 0 | 11 | 9 | [![](https://github.com/gadenbuie/epoxy/workflows/Package%20Maintenance/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52592822515) [![](https://github.com/gadenbuie/epoxy/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52592820590) [![](https://github.com/gadenbuie/epoxy/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52592820747) [![](https://github.com/gadenbuie/epoxy/workflows/test-coverage.yaml/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52592820550) | <a href="https://github.com/gadenbuie/epoxy/commit/6c3ef73745218521c71605d66c1576f964f02d9f" title="chore(deps): npm audit fix for dev tooling">6c3ef7</a> |
+| [gadenbuie/epoxy](https://github.com/gadenbuie/epoxy) | 216 | 0 | 8 | 9 | [![](https://github.com/gadenbuie/epoxy/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/epoxy/actions/runs/52592820747) | <a href="https://github.com/gadenbuie/epoxy/commit/6c3ef73745218521c71605d66c1576f964f02d9f" title="chore(deps): npm audit fix for dev tooling">6c3ef7</a> |
 | [gadenbuie/cleanrmd](https://github.com/gadenbuie/cleanrmd) | 157 | 0 | 1 | 7 | [![](https://github.com/gadenbuie/cleanrmd/workflows/Package%20Maintenance/badge.svg)](https://github.com/gadenbuie/cleanrmd/actions/runs/36897653081) [![](https://github.com/gadenbuie/cleanrmd/workflows/R-CMD-check/badge.svg)](https://github.com/gadenbuie/cleanrmd/actions/runs/36897652012) | <a href="https://github.com/gadenbuie/cleanrmd/commit/5b297d6f8f637a018868b074376cb8c02e329c88" title="fix: clean up closed PR previews">5b297d</a> |
 | [gadenbuie/cleanrmd](https://github.com/gadenbuie/cleanrmd) | 157 | 0 | 1 | 7 | [![](https://github.com/gadenbuie/cleanrmd/workflows/Deploy%20documentation/badge.svg)](https://github.com/gadenbuie/cleanrmd/actions/runs/36895865667) | <a href="https://github.com/gadenbuie/cleanrmd/commit/ca51ca1cda2ef863ed5e7dc458eef934c5e2856d" title="Increment version number to 0.2.0.9000">ca51ca</a> |
 | [gadenbuie/shrtcts](https://github.com/gadenbuie/shrtcts) | 125 | 1 | 6 | 6 | [![](https://github.com/gadenbuie/shrtcts/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/shrtcts/actions/runs/28392230781) | <a href="https://github.com/gadenbuie/shrtcts/commit/5b9e6cd80162fe0fbadfadfc19abbadee3a9da62" title="fix(roxygen2): Use `tag_words()` for roxygen2 v8+">5b9e6c</a> |
