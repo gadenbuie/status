@@ -2,7 +2,7 @@ GitHub Dashboard
 ================
 
 ![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)
-2026-12-29 22:46:32 UTC
+2026-12-30 19:20:00 UTC
 
 | Repo | Stars | Subscribers | Issues | Forks | Status | Commit |
 |:---|---:|---:|---:|---:|:---|:---|
@@ -11,14 +11,15 @@ GitHub Dashboard
 | [gadenbuie/shrtcts](https://github.com/gadenbuie/shrtcts) | 125 | 1 | 6 | 6 | [![](https://github.com/gadenbuie/shrtcts/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/shrtcts/actions/runs/28392230781) | <a href="https://github.com/gadenbuie/shrtcts/commit/5b9e6cd80162fe0fbadfadfc19abbadee3a9da62" title="fix(roxygen2): Use `tag_words()` for roxygen2 v8+">5b9e6c</a> |
 | [gadenbuie/grkstyle](https://github.com/gadenbuie/grkstyle) | 90 | 0 | 5 | 15 | [![](https://github.com/gadenbuie/grkstyle/workflows/R-CMD-check/badge.svg)](https://github.com/gadenbuie/grkstyle/actions/runs/29965736775) | <a href="https://github.com/gadenbuie/grkstyle/commit/36707d97c2bceafc1f269555159289827279522c" title="Fix legacy styler unindent wrapper (#14)">36707d</a> |
 | [gadenbuie/metathis](https://github.com/gadenbuie/metathis) | 66 | 1 | 5 | 5 | [![](https://github.com/gadenbuie/metathis/workflows/R-CMD-check/badge.svg)](https://github.com/gadenbuie/metathis/actions/runs/52296713705) [![](https://github.com/gadenbuie/metathis/workflows/pkgdown/badge.svg)](https://github.com/gadenbuie/metathis/actions/runs/41673090432) | <a href="https://github.com/gadenbuie/metathis/commit/2dd7600ceb83766c0249541fd0f3ec79296088ba" title="Increment version number to 1.1.5.9000">2dd760</a> |
-| [gadenbuie/mynorfolk-dash](https://github.com/gadenbuie/mynorfolk-dash) | 43 | 0 | 1 | 7 | [![](https://github.com/gadenbuie/mynorfolk-dash/workflows/build-dash/badge.svg)](https://github.com/gadenbuie/mynorfolk-dash/actions/runs/28040863631) | <a href="https://github.com/gadenbuie/mynorfolk-dash/commit/4619c7c814725af56f2d3d6371f34dd2f5d6726b" title="[auto] Build Dashboard 2026-04-24 11:16">4619c7</a> |
-| [gadenbuie/gadenbuie](https://github.com/gadenbuie/gadenbuie) | 6 | 0 | 0 | 5 | [![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/52587403113) | <a href="https://github.com/gadenbuie/gadenbuie/commit/c5a0ba980b347fa9ef9a0fa9f97a6cfba7f8fd6c" title="Update github-metrics.svg - [Skip GitHub Action]">c5a0ba</a> |
+| [gadenbuie/mynorfolk-dash](https://github.com/gadenbuie/mynorfolk-dash) | 43 | 0 | 1 | 8 | [![](https://github.com/gadenbuie/mynorfolk-dash/workflows/build-dash/badge.svg)](https://github.com/gadenbuie/mynorfolk-dash/actions/runs/28040863631) | <a href="https://github.com/gadenbuie/mynorfolk-dash/commit/4619c7c814725af56f2d3d6371f34dd2f5d6726b" title="[auto] Build Dashboard 2026-04-24 11:16">4619c7</a> |
+| [gadenbuie/status](https://github.com/gadenbuie/status) | 29 | 3 | 1 | 4 | [![](https://github.com/gadenbuie/status/workflows/Render%20Status/badge.svg)](https://github.com/gadenbuie/status/actions/runs/52821965059) | <a href="https://github.com/gadenbuie/status/commit/f95210ec398b61b7a4bee2b0999624591301dbea" title="[status] gadenbuie/epoxy 2026-12-29 22:47:57 UTC">f95210</a> |
+| [gadenbuie/gadenbuie](https://github.com/gadenbuie/gadenbuie) | 6 | 0 | 0 | 5 | [![](https://github.com/gadenbuie/gadenbuie/workflows/Metrics/badge.svg)](https://github.com/gadenbuie/gadenbuie/actions/runs/52785101458) | <a href="https://github.com/gadenbuie/gadenbuie/commit/fdcc065b31087c49ee3fa8db5c82eb0f69b486f7" title="Update github-metrics.svg - [Skip GitHub Action]">fdcc06</a> |
 | [gadenbuie/utpr](https://github.com/gadenbuie/utpr) | 2 | 0 | 0 | 1 | [![](https://github.com/gadenbuie/utpr/workflows/CI/badge.svg)](https://github.com/gadenbuie/utpr/actions/runs/42289659560) [![](https://github.com/gadenbuie/utpr/workflows/Release/badge.svg)](https://github.com/gadenbuie/utpr/actions/runs/42289827038) | <a href="https://github.com/gadenbuie/utpr/commit/e5facd440f16520ff42238d1d48f937c040bfd6d" title="fix: prefer a literal numeric branch over PR-number resolution">e5facd</a> |
 | [gadenbuie/seams](https://github.com/gadenbuie/seams) | 1 | 0 | 0 | 0 | [![](https://github.com/gadenbuie/seams/workflows/check%20cli/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/50151173312) [![](https://github.com/gadenbuie/seams/workflows/Deploy%20docs/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/50151173608) | <a href="https://github.com/gadenbuie/seams/commit/f87068262dcebb2988950b7e3c6e26155ef0b5c2" title="docs: start the try-it guide with a proposal and the real skills">f87068</a> |
 | [gadenbuie/seams](https://github.com/gadenbuie/seams) | 1 | 0 | 0 | 0 | [![](https://github.com/gadenbuie/seams/workflows/Publish%20@grrrck/seams/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/48576587258) [![](https://github.com/gadenbuie/seams/workflows/Release/badge.svg)](https://github.com/gadenbuie/seams/actions/runs/48576587244) | <a href="https://github.com/gadenbuie/seams/commit/fab3312854cfb337cba374793bcd863e2d8e9819" title="chore(release): v0.4.1">fab331</a> |
 | [gadenbuie/ga-44-election-26](https://github.com/gadenbuie/ga-44-election-26) | 0 | 0 | 0 | 0 | [![](https://github.com/gadenbuie/ga-44-election-26/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)](https://github.com/gadenbuie/ga-44-election-26/actions/runs/41845014958) | <a href="https://github.com/gadenbuie/ga-44-election-26/commit/aeadf4188868a71de3727f5b7a507dcf6b47456a" title="Colour all non-Republican/Democrat winners orange">aeadf4</a> |
 | [gadenbuie/local-speed-check](https://github.com/gadenbuie/local-speed-check) | 0 | 0 | 0 | 0 | [![](https://github.com/gadenbuie/local-speed-check/workflows/Deploy%20to%20GitHub%20Pages/badge.svg)](https://github.com/gadenbuie/local-speed-check/actions/runs/32513418773) | <a href="https://github.com/gadenbuie/local-speed-check/commit/564835107b890b7b40029737321f009dab8142f7" title="✨ initial commit">564835</a> |
-| [gadenbuie/new-brew](https://github.com/gadenbuie/new-brew) | 0 | 0 | 0 | 0 | [![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/52612670817) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836) | \<a href=“<https://github.com/gadenbuie/new-brew/commit/1aef016006f012d509b5f875a302031aaa10b1d8>” title=“feat: badge”new” only while a package is actually new”\>1aef01</a> |
+| [gadenbuie/new-brew](https://github.com/gadenbuie/new-brew) | 0 | 0 | 0 | 0 | [![](https://github.com/gadenbuie/new-brew/workflows/data/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/52783842566) [![](https://github.com/gadenbuie/new-brew/workflows/deploy/badge.svg)](https://github.com/gadenbuie/new-brew/actions/runs/41477551836) | \<a href=“<https://github.com/gadenbuie/new-brew/commit/1aef016006f012d509b5f875a302031aaa10b1d8>” title=“feat: badge”new” only while a package is actually new”\>1aef01</a> |
 
 ## Repos without Github Actions
 
@@ -26,12 +27,12 @@ GitHub Dashboard
 |:---|---:|---:|---:|---:|
 | [gadenbuie/tidyexplain](https://github.com/gadenbuie/tidyexplain) | 794 | 0 | 14 | 234 |
 | [rstudio/learnr](https://github.com/rstudio/learnr) | 738 | 31 | 152 | 239 |
-| [gadenbuie/rsthemes](https://github.com/gadenbuie/rsthemes) | 663 | 0 | 33 | 49 |
+| [gadenbuie/rsthemes](https://github.com/gadenbuie/rsthemes) | 662 | 0 | 33 | 49 |
 | [gadenbuie/regexplain](https://github.com/gadenbuie/regexplain) | 492 | 0 | 2 | 27 |
 | [gadenbuie/xaringanExtra](https://github.com/gadenbuie/xaringanExtra) | 448 | 11 | 32 | 37 |
 | [gadenbuie/xaringanthemer](https://github.com/gadenbuie/xaringanthemer) | 444 | 9 | 7 | 27 |
 | [gadenbuie/ggpomological](https://github.com/gadenbuie/ggpomological) | 334 | 0 | 10 | 19 |
-| [gadenbuie/epoxy](https://github.com/gadenbuie/epoxy) | 216 | 0 | 8 | 10 |
+| [gadenbuie/epoxy](https://github.com/gadenbuie/epoxy) | 216 | 0 | 8 | 9 |
 | [rstudio/gradethis](https://github.com/rstudio/gradethis) | 163 | 12 | 41 | 41 |
 | [gadenbuie/countdown](https://github.com/gadenbuie/countdown) | 160 | 0 | 10 | 16 |
 | [gadenbuie/tweet-conf-dash](https://github.com/gadenbuie/tweet-conf-dash) | 125 | 0 | 6 | 74 |
@@ -49,7 +50,6 @@ GitHub Dashboard
 | [gadenbuie/rsconf_tweets](https://github.com/gadenbuie/rsconf_tweets) | 31 | 0 | 0 | 13 |
 | [gadenbuie/quarto-partials](https://github.com/gadenbuie/quarto-partials) | 30 | 0 | 2 | 1 |
 | [gadenbuie/slides](https://github.com/gadenbuie/slides) | 29 | 0 | 1 | 15 |
-| [gadenbuie/status](https://github.com/gadenbuie/status) | 29 | 3 | 1 | 4 |
 | [gadenbuie/ermoji](https://github.com/gadenbuie/ermoji) | 27 | 0 | 0 | 0 |
 | [gadenbuie/quarto-auto-dark](https://github.com/gadenbuie/quarto-auto-dark) | 26 | 0 | 0 | 0 |
 | [gadenbuie/garrickadenbuie-com](https://github.com/gadenbuie/garrickadenbuie-com) | 25 | 0 | 40 | 7 |
@@ -141,6 +141,7 @@ GitHub Dashboard
 | [gadenbuie/herdr-positron](https://github.com/gadenbuie/herdr-positron) | 0 | 0 | 0 | 0 |
 | [gadenbuie/isg-2018](https://github.com/gadenbuie/isg-2018) | 0 | 0 | 0 | 0 |
 | [gadenbuie/iyo-apero-awesome](https://github.com/gadenbuie/iyo-apero-awesome) | 0 | 0 | 0 | 0 |
+| [gadenbuie/pantry](https://github.com/gadenbuie/pantry) | 0 | 0 | 0 | 0 |
 | [gadenbuie/pi-cache-warm-decay](https://github.com/gadenbuie/pi-cache-warm-decay) | 0 | 0 | 0 | 0 |
 | [gadenbuie/pi-hand-off](https://github.com/gadenbuie/pi-hand-off) | 0 | 0 | 0 | 0 |
 | [gadenbuie/pkgDocsWorkflowTest](https://github.com/gadenbuie/pkgDocsWorkflowTest) | 0 | 0 | 1 | 0 |
